@@ -1,0 +1,4 @@
+Source,Property,Mean,Median,Std. Dev,Min,Max
+ChatGPT,Yield Strength (MPa),823.1,811.2,243.5,340.5,1350.2
+Claude,Yield Strength (MPa),785.4,805,215.1,380,1185
+Perplexity,Yield Strength (MPa),912.3,920,98.4,750,1200
